@@ -28,12 +28,8 @@ I am a Computer Science student passionate about system building and problem-sol
 | **Math Quiz Master** | تطبيق اختبارات رياضية تفاعلي | C++ | [🔗 View](https://github.com) |
 | **Rock Paper Scissors** | لعبة كلاسيكية بمنطق برمجي منظم | C++ | [🔗 View](https://github.com) |
 
----
 
-### 🛠️ الأدوات والتقنيات | Tech Stack
-- **Core Language:** ![C++](https://img.shields.io)
-- **Tools:** ![Git](https://img.shields.io) ![GitHub](https://img.shields.io) ![VS Code](https://img.shields.io)
-- **Learning Now:** ![HTML5](https://img.shields.io) ![CSS3](https://img.shields.io)
+
 
 ---
 

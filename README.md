@@ -1,34 +1,47 @@
-# 👋 أهلاً بك، أنا فهد بدوي | Fahad Badawi
-### 🎓 طالب علوم حاسوب | مطور برمجيات طموح (Future Software Engineer)
+# 👋 أهلاً بك، أنا فهد بدوي | Hi, I'm Fahad Badawi 🚀
+### 🎓 طالب علوم حاسوب | مطور برمجيات طموح
+### 🎓 CS Student | Aspiring Software Engineer
 
 ---
 
-### 👨‍💻 من أنا؟ (About Me)
-أنا طالب في تخصص **علوم الحاسب**، أؤمن أن البرمجة هي فن حل المشكلات قبل أن تكون مجرد كتابة كود. حالياً، أقوم ببناء أساس هندسي قوي من خلال اتباع منهج **[Programming Advices](https://programmingadvices.com)**، مع التركيز على فهم كيفية عمل الحاسوب من الداخل.
+### 👨‍💻 نبذة عني | About Me
+**العربية:**
+أنا طالب علوم حاسوب شغوف ببناء الأنظمة وحل المشكلات البرمجية. أتبع حالياً خارطة طريق هندسية احترافية من خلال منصة **[Programming Advices](https://programmingadvices.com)** لبناء أساس متين في علوم الحاسب.
+
+**English:**
+I am a Computer Science student passionate about system building and problem-solving. Currently following a professional engineering roadmap via **[Programming Advices](https://programmingadvices.com)** to build a rock-solid foundation in Computer Science.
 
 ---
 
-### 🚀 إلى ماذا أطمح؟ (My Aspirations)
-هدفي ليس مجرد كتابة تطبيقات، بل أن أصبح **Full-Stack Developer** محترف يمتلك مهارات هندسية عميقة.
+### 🎯 طموحاتي المستقبلية | My Aspirations
+**أطمح لأن أصبح مطور Full-Stack :**
+**Aiming to become a professional Full-Stack :**
+
+
+
+### 📂 مشاريعي الحالية | Featured Projects
+
+
+| Project | Description | Tech | رابط المشروع |
+| :--- | :--- | :--- | :--- |
+| **Simple Bank System** | نظام بنكي متكامل يتعامل مع الملفات | C++ | [🔗 View](https://github.com) |
+| **Math Quiz Master** | تطبيق اختبارات رياضية تفاعلي | C++ | [🔗 View](https://github.com) |
+| **Rock Paper Scissors** | لعبة كلاسيكية بمنطق برمجي منظم | C++ | [🔗 View](https://github.com) |
 
 ---
 
-### 📂 مشاريعي الحالية (Featured Projects)
-لقد قمت بتوثيق رحلتي التعليمية من خلال هذه المشاريع التي تعكس تطوري البرمجي:
-
-
-| المشروع | الوصف التقني | لغة البرمجة |
-| :--- | :--- | :--- |
-| 🏦 **[نظام إدارة البنك](https://github.com)** | نظام متكامل (CRUD) يتعامل مع الملفات النصية كقاعدة بيانات. | C++ |
-| 🧠 **[اختبار الرياضيات](https://github.com)** | تطبيق تفاعلي يولد مسائل رياضية عشوائية بمستويات صعوبة مختلفة. | C++ |
-| 🪨 **[حجر ورقة مقص](https://github.com)** | لعبة كلاسيكية تركز على بناء المنطق البرمجي المنظم. | C++ |
+### 🛠️ الأدوات والتقنيات | Tech Stack
+- **Core Language:** ![C++](https://img.shields.io)
+- **Tools:** ![Git](https://img.shields.io) ![GitHub](https://img.shields.io) ![VS Code](https://img.shields.io)
+- **Learning Now:** ![HTML5](https://img.shields.io) ![CSS3](https://img.shields.io)
 
 ---
 
-#.
+### 📈 إحصائيات الحساب | GitHub Stats
+![Fahad's GitHub stats](https://github-readme-stats.vercel.app)
 
 ---
 
-### 📫 تواصل معي (Connect with Me)
+### 📫 تواصل معي | Connect with Me
 - **GitHub:** [fahadbadawi](https://github.com)
-- ✨ *كل مشروع أرفعه هو خطوة جديدة نحو حلمي الكبير في عالم البرمجيات!*
+- ✨ *كل كود أكتبه هو خطوة نحو الاحترافية | Every line of code is a step toward mastery.*

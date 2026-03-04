@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 أهلاً بك، أنا فهد بدوي | Fahad Badawi
+### 🎓 طالب علوم حاسوب | مطور برمجيات طموح (Future Software Engineer)
 
-<!--
-**fahadbadawi/fahadbadawi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👨‍💻 من أنا؟ (About Me)
+أنا طالب في تخصص **علوم الحاسب**، أؤمن أن البرمجة هي فن حل المشكلات قبل أن تكون مجرد كتابة كود. حالياً، أقوم ببناء أساس هندسي قوي من خلال اتباع منهج **[Programming Advices](https://programmingadvices.com)**، مع التركيز على فهم كيفية عمل الحاسوب من الداخل.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 إلى ماذا أطمح؟ (My Aspirations)
+هدفي ليس مجرد كتابة تطبيقات، بل أن أصبح **Full-Stack Developer** محترف يمتلك مهارات هندسية عميقة.
+
+---
+
+### 📂 مشاريعي الحالية (Featured Projects)
+لقد قمت بتوثيق رحلتي التعليمية من خلال هذه المشاريع التي تعكس تطوري البرمجي:
+
+
+| المشروع | الوصف التقني | لغة البرمجة |
+| :--- | :--- | :--- |
+| 🏦 **[نظام إدارة البنك](https://github.com)** | نظام متكامل (CRUD) يتعامل مع الملفات النصية كقاعدة بيانات. | C++ |
+| 🧠 **[اختبار الرياضيات](https://github.com)** | تطبيق تفاعلي يولد مسائل رياضية عشوائية بمستويات صعوبة مختلفة. | C++ |
+| 🪨 **[حجر ورقة مقص](https://github.com)** | لعبة كلاسيكية تركز على بناء المنطق البرمجي المنظم. | C++ |
+
+---
+
+#.
+
+---
+
+### 📫 تواصل معي (Connect with Me)
+- **GitHub:** [fahadbadawi](https://github.com)
+- ✨ *كل مشروع أرفعه هو خطوة جديدة نحو حلمي الكبير في عالم البرمجيات!*
